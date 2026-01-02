@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="w-full">
+    
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+
+            <!-- Logo -->
+            <div class="text-2xl font-bold text-blue-600">
+            Fickle<span style="color: #0a9ede;">Flight</span>
+            </div>
+
+
+
+            <!--navigateur-->
+            <div class="flex items-center gap-5">
+            <a href="#" class="text-blue-600">Explore</a>
+            <a href="#" class="hover:text-blue-600">Search</a>
+            <a href="#" class="hover:text-blue-600">Hotels</a>
+            <a href="#" class="hover:text-blue-600">Offers</a>
+            <i class="fa-regular fa-bell text-xl cursor-pointer"></i>
+            <img src="https://i.pravatar.cc/40"
+                alt="profile"
+                class="w-10 h-10 rounded-full object-cover cursor-pointer">
+            </div>
+
+        </div>
+    </header>
+    
+<section
+  class="relative min-h-screen flex flex-col items-center justify-center text-white"
+  style="background-image: url('https://avatars.mds.yandex.net/i?id=07cb9b8f26b0e52d3ef9dab99e8a1341632255d5-5245755-images-thumbs&n=13'); background-size: cover; background-position: center;"
+>
+
+  <div class="absolute inset-0 bg-blue-900/70"></div>
+
+  <!--les titres-->
+  <div class="relative z-10 text-center px-4">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">
+      Let's explore & travel the world
+    </h1>
+    <p class="text-lg mb-10">
+      Find the best destinations and the most popular stays!
+    </p>
+
+    <!-- Search Box  -->
+    <div class="bg-white rounded-xl p-6 w-full max-w-4xl text-gray-700">
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="font-bold">SEARCH FLIGHTS</h2>
+        <div class="flex gap-4 text-sm">
+          <label class="flex items-center gap-2">
+            <input type="radio" name="">
+            Return
+          </label>
+          <label class="flex items-center gap-2">
+            <input type="radio" name="" checked>
+            One-way
+          </label>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4 items-center">
+        <div>
+          <label class="text-sm">Departure</label>
+          <div class="flex items-center border rounded-md px-3 py-2">
+            <i class="fa-solid fa-plane-departure mr-2 text-gray-400"></i>
+            <input type="text" value="Singapore (SIN)" class="outline-none w-full">
+          </div>
+        </div>
+
+        <div>
+          <label class="text-sm">Arrival</label>
+          <div class="flex items-center border rounded-md px-3 py-2">
+            <i class="fa-solid fa-plane-arrival mr-2 text-gray-400"></i>
+            <input type="text" value="Los Angeles (LA)" class="outline-none w-full">
+          </div>
+        </div>
+
+        <div>
+          <label class="text-sm">Date</label>
+          <div class="flex items-center border rounded-md px-3 py-2">
+            <i class="fa-regular fa-calendar mr-2 text-gray-400"></i>
+            <input type="text" value="01/05/2022" class="outline-none w-full">
+          </div>
+        </div>
+
+        <button class="bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 rounded-md mt-6">
+          SEARCH FLIGHTS
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 py-16">
+
+  <!-- Recent Searches -->
+  <h2 class="text-gray-700 font-semibold mb-6">RECENT SEARCHES</h2>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <!-- SIN-LAX -->
+    <div class="border rounded-xl p-6 flex justify-between items-center">
+      <span class="text-blue-600 font-bold text-xl">SIN</span>
+
+      <div class="flex items-center gap-3 text-blue-600">
+        <i class="fa-regular fa-circle"></i>
+        <span class="border-t-2 border-dotted w-16"></span>
+        <i class="fa-solid fa-plane"></i>
+        <span class="border-t-2 border-dotted w-16"></span>
+        <i class="fa-regular fa-circle"></i>
+      </div>
+
+      <span class="text-blue-600 font-bold text-xl">LAX</span>
+
+      <span class="text-gray-700 font-medium">
+        Depart On: <span class="font-bold">7 Sep 2021</span>
+      </span>
+    </div>
+
+    <!-- MY-DUB -->
+    <div class="border rounded-xl p-6 flex justify-between items-center">
+      <span class="text-blue-600 font-bold text-xl">MY</span>
+
+      <div class="flex items-center gap-3 text-blue-600">
+        <i class="fa-regular fa-circle"></i>
+        <span class="border-t-2 border-dotted w-16"></span>
+        <i class="fa-solid fa-plane"></i>
+        <span class="border-t-2 border-dotted w-16"></span>
+        <i class="fa-regular fa-circle"></i>
+      </div>
+
+      <span class="text-blue-600 font-bold text-xl">DUB</span>
+
+      <span class="text-gray-700 font-medium">
+        Depart On: <span class="font-bold">9 Sep 2021</span>
+      </span>
+    </div>
+  </div>
+
+  <!-- Prepare for your trip -->
+  <h2 class="text-gray-400 uppercase text-sm mt-16 mb-8">
+    PREPARE FOR YOUR TRIP
+  </h2>
+
+  <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-10 text-center">
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-pink-500 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-bed"></i>
+      </div>
+      <p class="text-gray-600">Hotel</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-orange-400 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-ticket"></i>
+      </div>
+      <p class="text-gray-600">Attractions</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-green-400 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-utensils"></i>
+      </div>
+      <p class="text-gray-600">Eats</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-yellow-400 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-bus"></i>
+      </div>
+      <p class="text-gray-600">Commute</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-blue-400 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-car"></i>
+      </div>
+      <p class="text-gray-600">Taxi</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-2">
+      <div class="bg-lime-500 text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl">
+        <i class="fa-solid fa-film"></i>
+      </div>
+      <p class="text-gray-600">Movies</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="p-8 bg-gray-50">
+  <div class="flex justify-between items-end mb-6">
+    <div>
+      <p class="text-blue-600 font-bold text-xs tracking-widest uppercase">Plan Your Next Trip</p>
+      <h2 class="text-3xl font-bold text-gray-800">Most Popular Destinations</h2>
+    </div>
+    <a href="#" class="text-blue-600 font-semibold flex items-center gap-1 hover:underline">
+      View all destinations 
+      <span>&rarr;</span>
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+    
+    <div class="relative h-[200px] rounded-xl overflow-hidden group cursor-pointer shadow-lg">
+      <img 
+        src="https://avatars.mds.yandex.net/i?id=0e1394304eaad5cbc31fc383f34d160062474958-4360790-images-thumbs&n=13" 
+        alt="Destination" 
+        class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30"></div>
+      
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+        <div class="flex justify-between items-start">
+          <h3 class="text-xl font-bold">Paris</h3>
+          <span class="text-xs font-semibold opacity-80 uppercase pt-1">From</span>
+        </div>
+        <div class="self-end">
+          <span class="text-3xl font-bold">$699</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative h-[200px] rounded-xl overflow-hidden group cursor-pointer shadow-lg">
+      <img src="https://avatars.mds.yandex.net/i?id=fceccac5a6046cf36f9ef6c37fff99f71a68c37d-10310841-images-thumbs&n=13" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+        <div class="flex justify-between items-start"><h3 class="text-xl font-bold">Greece</h3><span class="text-xs font-semibold opacity-80 uppercase pt-1">From</span></div>
+        <div class="self-end"><span class="text-3xl font-bold">$1079</span></div>
+      </div>
+    </div>
+
+    <div class="relative h-[200px] rounded-xl overflow-hidden group cursor-pointer shadow-lg">
+      <img src="https://avatars.mds.yandex.net/i?id=5ae54a8c916f04d8eb26ed72f334a4fdac9ffbc6-12638015-images-thumbs&n=13" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+        <div class="flex justify-between items-start"><h3 class="text-xl font-bold">Norway</h3><span class="text-xs font-semibold opacity-80 uppercase pt-1">From</span></div>
+        <div class="self-end"><span class="text-3xl font-bold">$895</span></div>
+      </div>
+    </div>
+
+    <div class="relative h-[200px] rounded-xl overflow-hidden group cursor-pointer shadow-lg">
+      <img src="https://avatars.mds.yandex.net/i?id=bcf7b4259a8a961acd0c239a5082ebd26d42e217-8282929-images-thumbs&n=13" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform" />
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/30"></div>
+      <div class="absolute inset-0 p-5 flex flex-col justify-between text-white">
+        <div class="flex justify-between items-start"><h3 class="text-xl font-bold">Tuscany</h3><span class="text-xs font-semibold opacity-80 uppercase pt-1">From</span></div>
+        <div class="self-end"><span class="text-3xl font-bold">$1245</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="p-8 bg-white max-w-7xl mx-auto">
+  <div class="flex justify-between items-center mb-8">
+    <h2 class="text-2xl font-bold text-gray-800 tracking-tight">Popular Stays</h2>
+    <a href="#" class="text-blue-600 font-medium flex items-center gap-2 hover:text-blue-700">
+      View all stays 
+      <i class="fa-solid fa-arrow-right text-sm"></i>
+    </a>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    
+    <div class="bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow p-4 flex flex-col">
+      <div class="relative h-48 mb-4">
+        <img 
+          src="https://avatars.mds.yandex.net/i?id=1fb7f90f73326f235056b45fb4a92df5fa027c28-8549420-images-thumbs&n=13" 
+          alt="Matterhorn Suites" 
+          class="w-full h-full object-cover rounded-lg"
+        />
+      </div>
+
+      <div class="flex-1">
+        <div class="flex justify-between items-start mb-1">
+          <p class="text-gray-400 text-sm">Entire bungalow</p>
+          <button class="text-blue-500 hover:text-blue-700">
+            <i class="fa-regular fa-circle-play text-xl"></i>
+          </button>
+        </div>
+        <h3 class="text-lg font-bold text-gray-800 mb-1">Matterhorn Suites</h3>
+        <p class="text-gray-700 mb-3">$575/night</p>
+        
+        <div class="flex items-center gap-1 text-sm mb-4">
+          <i class="fa-solid fa-star text-yellow-400"></i>
+          <span class="font-bold text-gray-800">4.9</span>
+          <span class="text-blue-500">(60 reviews)</span>
+        </div>
+      </div>
+
+      <button class="w-full py-2 border border-blue-100 text-blue-600 font-semibold rounded-md hover:bg-blue-50 transition-colors uppercase text-xs tracking-wider">
+        More Details
+      </button>
+    </div>
+
+    <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-4 flex flex-col">
+      <div class="h-48 mb-4 overflow-hidden rounded-lg">
+        <img src="https://avatars.mds.yandex.net/i?id=fe080a9d2f2f1b5e89e440433c8e7e77c765d49a-5254775-images-thumbs&n=13" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex-1">
+        <div class="flex justify-between items-start mb-1"><p class="text-gray-400 text-sm">2-Story beachfront suite</p><i class="fa-regular fa-circle-play text-blue-500 text-xl"></i></div>
+        <h3 class="text-lg font-bold text-gray-800 mb-1">Discovery Shores</h3>
+        <p class="text-gray-700 mb-3">$360/night</p>
+        <div class="flex items-center gap-1 text-sm mb-4"><i class="fa-solid fa-star text-yellow-400"></i><span class="font-bold">4.8</span><span class="text-blue-500">(116 reviews)</span></div>
+      </div>
+      <button class="w-full py-2 border border-blue-100 text-blue-600 font-semibold rounded-md hover:bg-blue-50 uppercase text-xs">More Details</button>
+    </div>
+
+    <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-4 flex flex-col">
+      <div class="h-48 mb-4 overflow-hidden rounded-lg">
+        <img src="https://avatars.mds.yandex.net/i?id=37c641f56aea0333f2d1dc7c223f0113fcaaa0cb-8338814-images-thumbs&n=13" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex-1">
+        <div class="flex justify-between items-start mb-1"><p class="text-gray-400 text-sm">Single deluxe hut</p><i class="fa-regular fa-circle-play text-blue-500 text-xl"></i></div>
+        <h3 class="text-lg font-bold text-gray-800 mb-1">Arctic Hut</h3>
+        <p class="text-gray-700 mb-3">$420/night</p>
+        <div class="flex items-center gap-1 text-sm mb-4"><i class="fa-solid fa-star text-yellow-400"></i><span class="font-bold">4.7</span><span class="text-blue-500">(78 reviews)</span></div>
+      </div>
+      <button class="w-full py-2 border border-blue-100 text-blue-600 font-semibold rounded-md hover:bg-blue-50 uppercase text-xs">More Details</button>
+    </div>
+
+    <div class="bg-white rounded-xl border border-gray-100 shadow-sm p-4 flex flex-col">
+      <div class="h-48 mb-4 overflow-hidden rounded-lg">
+        <img src="https://i.pinimg.com/originals/83/08/0b/83080b87d28be13b5c4409ace73c905a.jpg" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex-1">
+        <div class="flex justify-between items-start mb-1"><p class="text-gray-400 text-sm">Deluxe King Room</p><i class="fa-regular fa-circle-play text-blue-500 text-xl"></i></div>
+        <h3 class="text-lg font-bold text-gray-800 mb-1">Lake Louise Inn</h3>
+        <p class="text-gray-700 mb-3">$244/night</p>
+        <div class="flex items-center gap-1 text-sm mb-4"><i class="fa-solid fa-star text-yellow-400"></i><span class="font-bold">4.6</span><span class="text-blue-500">(63 reviews)</span></div>
+      </div>
+      <button class="w-full py-2 border border-blue-100 text-blue-600 font-semibold rounded-md hover:bg-blue-50 uppercase text-xs">More Details</button>
+    </div>
+
+  </div>
+</section>  
+
+<!--formulaire-->
+<section class="bg-white py-12 px-4">
+  <div class="max-w-md mx-auto text-center">
+    
+    <p class="text-blue-600 font-bold text-[10px] tracking-widest uppercase mb-1">
+      Subscribe to our newsletter
+    </p>
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">
+      Get weekly updates
+    </h2>
+
+    <div class="bg-white rounded-xl border border-gray-100 shadow-xl p-6 text-left mx-auto">
+      <p class="text-gray-500 text-sm mb-5">
+        Fill in your details to join the party!
+      </p>
+
+      <form class="space-y-4">
+        <div>
+          <input 
+            type="text" 
+            placeholder="Your name" 
+            class="w-full px-3 py-2.5 text-sm rounded-md border border-gray-300 focus:outline-none focus:ring-1 focus:ring-blue-500 transition-all placeholder-gray-400"
+          >
+        </div>
+
+        <div>
+          <input 
+            type="email" 
+            placeholder="Email address" 
+            class="w-full px-3 py-2.5 text-sm rounded-md border border-gray-300 focus:outline-none focus:ring-1 focus:ring-blue-500 transition-all placeholder-gray-400"
+          >
+        </div>
+
+        <div class="pt-2">
+          <button 
+            type="submit" 
+            class="bg-[#F99D1C] hover:bg-[#e88d0f] text-white font-bold py-2.5 px-8 rounded-md transition-all uppercase tracking-wider text-[11px] shadow-sm active:scale-95"
+          >
+            Submit
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!--footer-->
+<footer class="bg-gradient-to-r from-[#0B669E] to-[#1DA1F2] text-white py-12 px-6 md:px-16">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10">
+    
+    <div class="md:col-span-5 space-y-6">
+      <div class="flex items-center gap-2">
+        <h2 class="text-3xl font-bold tracking-tight">ATIFI TARIK</h2>
+      </div>
+      <p class="text-white/80 text-sm leading-relaxed max-w-sm">
+        Fickle Flight is your one-stop travel portal. We offer hassle free flight and hotel bookings. We also have all your flight needs in you online shop.
+      </p>
+      <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#1DA1F2] hover:bg-gray-100 transition-colors">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#1DA1F2] hover:bg-gray-100 transition-colors">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-[#1DA1F2] hover:bg-gray-100 transition-colors">
+          <i class="fa-brands fa-twitter"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hidden md:block md:col-span-1 border-l border-white/20 h-3/4 self-center"></div>
+
+    <div class="md:col-span-6 grid grid-cols-2 md:grid-cols-3 gap-8">
+      
+      <div>
+        <h3 class="font-bold text-lg mb-4">Company</h3>
+        <ul class="space-y-3 text-sm text-white/80">
+          <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">News</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">How we work</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-4">Support</h3>
+        <ul class="space-y-3 text-sm text-white/80">
+          <li><a href="#" class="hover:text-white transition-colors">Account</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Support Center</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Accessibility</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-4">More</h3>
+        <ul class="space-y-3 text-sm text-white/80">
+          <li><a href="#" class="hover:text-white transition-colors">Covid Advisory</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Airline Fees</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Tips</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Quarantine Rules</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    
+</body>
+</html>
